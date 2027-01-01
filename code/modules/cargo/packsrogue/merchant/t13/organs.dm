@@ -18,7 +18,7 @@
 	cost = 10
 	contains = list(/obj/item/organ/liver)
 
-/datum/supply_pack/rogue/organs/liver
+/datum/supply_pack/rogue/organs/stomach
 	name = "STOMACH"
 	cost = 10
 	contains = list(/obj/item/organ/stomach)
