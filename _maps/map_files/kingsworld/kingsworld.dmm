@@ -1662,9 +1662,16 @@
 /turf/open/floor/rogue/med,
 /area/rogue/under/cave/warmachine)
 "bua" = (
-/obj/structure/table/wood/perserdunsmall,
+/obj/structure/table/optable,
+/obj/structure/roguemachine/goldface/public/organmachine{
+	pixel_y = 4
+	},
 /obj/item/storage/belt/rogue/pouch/coins/mid{
-	pixel_y = 6
+	pixel_y = -3;
+	pixel_x = -14
+	},
+/obj/structure/fluff/walldeco/med5{
+	pixel_y = 31
 	},
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
@@ -3501,6 +3508,14 @@
 /obj/structure/table/vtable,
 /obj/item/natural/bundle/cloth,
 /obj/item/natural/bundle/cloth,
+/obj/item/natural/worms/leech{
+	pixel_x = 12;
+	pixel_y = 6
+	},
+/obj/item/natural/worms/leech{
+	pixel_y = 4;
+	pixel_x = 20
+	},
 /turf/open/floor/rogue/church,
 /area/rogue/indoors/perserdunbase)
 "dcD" = (
@@ -11903,11 +11918,7 @@
 /turf/open/floor/carpet/royalblack,
 /area/rogue/indoors/perserdunbase)
 "kUt" = (
-/obj/structure/table/wood/perserdunsmall,
-/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
-/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
-/obj/item/reagent_containers/glass/bottle/alchemical/meth,
-/obj/item/reagent_containers/glass/bottle/alchemical/meth,
+/obj/structure/table/vtable/v2,
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
 "kUx" = (
@@ -16045,14 +16056,15 @@
 /turf/open/floor/rogue/med,
 /area/rogue/outdoors/town)
 "oKJ" = (
-/obj/structure/table/optable,
-/obj/structure/roguemachine/goldface/public/organmachine{
-	pixel_y = 4
-	},
-/obj/structure/fluff/walldeco/med5{
-	pixel_y = 31
+/obj/structure/table/vtable,
+/obj/structure/machine/astrarium{
+	pixel_y = 8
 	},
 /turf/open/floor/rogue/med,
+/area/rogue/indoors/risvonbase)
+"oKP" = (
+/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
+/turf/closed/wall/mineral/rogue/risvon/long,
 /area/rogue/indoors/risvonbase)
 "oKX" = (
 /obj/effect/decal/cobbleedge{
@@ -18771,8 +18783,6 @@
 /obj/structure/fluff/walldeco/xavo{
 	pixel_y = 32
 	},
-/obj/item/natural/worms/leech,
-/obj/item/natural/worms/leech,
 /turf/open/floor/rogue/church,
 /area/rogue/indoors/perserdunbase)
 "rjL" = (
@@ -20274,6 +20284,7 @@
 	pixel_y = 0;
 	pixel_x = 32
 	},
+/obj/structure/fluff/grindwheel,
 /turf/open/floor/rogue/risvon,
 /area/rogue/indoors/risvonbase)
 "sGx" = (
@@ -20972,6 +20983,9 @@
 /obj/item/natural/worms/leech,
 /obj/item/natural/worms/leech,
 /obj/item/natural/worms/leech,
+/obj/item/reagent_containers/glass/bottle/alchemical/meth,
+/obj/item/reagent_containers/glass/bottle/alchemical/meth,
+/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
 "tgX" = (
@@ -26020,6 +26034,10 @@
 /area/rogue/outdoors/rtfield/eora)
 "xOd" = (
 /obj/structure/table/vtable,
+/obj/structure/machine/astrarium{
+	pixel_y = 8;
+	pixel_x = 1
+	},
 /turf/open/floor/rogue/church,
 /area/rogue/indoors/perserdunbase)
 "xOi" = (
@@ -179694,7 +179712,7 @@ cgC
 clJ
 cgC
 cwK
-uLE
+oKP
 uLE
 wuA
 uLE

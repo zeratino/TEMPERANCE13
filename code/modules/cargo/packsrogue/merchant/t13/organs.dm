@@ -18,6 +18,11 @@
 	cost = 10
 	contains = list(/obj/item/organ/liver)
 
+/datum/supply_pack/rogue/organs/stomach
+	name = "STOMACH"
+	cost = 10
+	contains = list(/obj/item/organ/stomach)
+
 /datum/supply_pack/rogue/organs/ears
 	name = "EARS"
 	cost = 10
@@ -34,10 +39,16 @@
 	contains = list(/obj/item/reagent_containers/lux)
 
 /datum/supply_pack/rogue/organs/health
-	name = "HEALTH (x2)"
+	name = "HEALTH INJECTION (x2)"
 	cost = 60
-	contains = list(/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew,
-	/obj/item/reagent_containers/glass/bottle/rogue/healthpotnew)
+	contains = list(/obj/item/reagent_containers/pill/patch/syringe/health,
+	/obj/item/reagent_containers/pill/patch/syringe/health)
+
+/datum/supply_pack/rogue/organs/health
+	name = "SURPLUS HEALTH INJECTION (x2)"
+	cost = 30
+	contains = list(/obj/item/reagent_containers/pill/patch/syringe/healthexpired,
+	/obj/item/reagent_containers/pill/patch/syringe/healthexpired)
 
 /datum/supply_pack/rogue/organs/leftarm
 	name = "MECHANICAL LEFT ARM"
