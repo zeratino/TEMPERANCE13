@@ -557,6 +557,10 @@
 	},
 /turf/open/floor/rogue/blocks/stonered/tiny,
 /area/rogue/indoors)
+"si" = (
+/obj/structure/machine/astrarium,
+/turf/open/floor/rogue/dirt/road,
+/area/rogue/outdoors)
 "sy" = (
 /obj/structure/table/wood{
 	dir = 1;
@@ -894,6 +898,7 @@
 /area/rogue/outdoors)
 "EV" = (
 /obj/effect/landmark/quest_spawner/medium,
+/obj/effect/landmark/astrarium_quest,
 /turf/open/floor/rogue/cobblerock,
 /area/rogue/outdoors/rtfield)
 "Fc" = (
@@ -3102,7 +3107,7 @@ BJ
 BJ
 BJ
 BJ
-BJ
+si
 BJ
 BJ
 BJ

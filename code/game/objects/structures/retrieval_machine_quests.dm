@@ -207,7 +207,7 @@
 			<h2>AVAILABLE TASKS</h2>
 
 			<a class=button href=byond://?src=\ref[src];action=mission_kill>
-				INITIATE PURGE MISSION
+				INITIATE ASSASSINATION MISSION
 			</a>
 
 			<a class=button href=byond://?src=\ref[src];action=mission_raid>
@@ -443,13 +443,13 @@
 
 /obj/structure/machine/astrarium/proc/mission_kill(mob/user)
 	if(!kill_quest_pool || !kill_quest_pool.len)
-		to_chat(user, span_warning("ASTRARIUM: No purge protocols are currently available."))
+		to_chat(user, span_warning("ASTRARIUM: No assassination protocols are currently available."))
 		missions_interface(user)
 		return
 	var/quest_type = pick(kill_quest_pool)
 	var/datum/astrarium_quest/kill/Q = new quest_type(src)
 	if(!start_quest(Q))
-		to_chat(user, span_warning("ASTRARIUM: Unable to initialize the purge mission."))
+		to_chat(user, span_warning("ASTRARIUM: Unable to initialize the assassination mission."))
 		missions_interface(user)
 		return
 	to_chat(user, span_notice("ASTRARIUM: [Q.name] INITIALIZED."))
@@ -523,7 +523,7 @@
 	active_quests -= quest
 	qdel(quest)
 	if(reward_turf)
-		new /obj/item/reagent_containers/food/snacks/rogue/handpie/berry(reward_turf)
+		new /obj/item/roguecoin/silver/pilefifty(reward_turf)
 	playsound(src, 'sound/ding.ogg', 100)
 	to_chat(user, span_notice("ASTRARIUM: TIMELINE RESULTS COMPILED SUCCESSFULLY."))
 	to_chat(user, span_notice("ASTRARIUM: CHRONOLOGICAL CORRECTION REWARD DISPENSED."))
@@ -620,7 +620,7 @@
 	return null
 
 /datum/astrarium_quest/kill
-	name = "PURGE TARGET"
+	name = "ASSASSINATION TARGET"
 	description = "Locate and eliminate the designated hostile entity."
 	var/mob/living/target
 	var/target_type
@@ -634,26 +634,7 @@
 	target_type = target_type_path
 
 /datum/astrarium_quest/kill/proc/select_target_location()
-	if(!astrarium)
-		return FALSE
-	var/turf/origin = get_turf(astrarium)
-	if(!origin)
-		return FALSE
-	var/list/valid_turfs = list()
-	for(var/turf/T in range(spawn_range, origin))
-		if(T.density)
-			continue
-		var/blocked = FALSE
-		for(var/mob/living/M in T)
-			if(M.stat != DEAD)
-				blocked = TRUE
-				break
-		if(blocked)
-			continue
-		valid_turfs += T
-	if(!valid_turfs.len)
-		return FALSE
-	target_location = pick(valid_turfs)
+	target_location = pick(GLOB.astrarium_quest_spawns)
 	return TRUE
 
 /datum/astrarium_quest/kill/start()
@@ -678,7 +659,7 @@
 	target_spawned = TRUE
 	RegisterSignal(target, COMSIG_LIVING_DEATH, PROC_REF(on_target_death))
 	if(astrarium)
-		astrarium.say("TARGET ANOMALY MATERIALIZED. PURGE PROTOCOL NOW ACTIVE.")
+		astrarium.say("TARGET ANOMALY MATERIALIZED. ASSASSINATION PROTOCOL NOW ACTIVE.")
 	return TRUE
 
 /datum/astrarium_quest/kill/proc/check_target_activation()
@@ -762,7 +743,8 @@
 	targets = list()
 	var/amount = rand(min_targets, max_targets)
 	for(var/i in 1 to amount)
-		var/mob/living/M = new target_type(target_location)
+		var/type = pick(target_type)
+		var/mob/living/M = new type(target_location)
 		if(!M)
 			continue
 		targets += M
@@ -820,21 +802,17 @@
 /datum/astrarium_quest/export/New(obj/structure/machine/astrarium/A)
 	..(A)
 	var/list/export_pool = list(
-		/obj/item/reagent_containers/food/snacks/rogue/meat/steak,
 		/obj/item/natural/stone,
 		/obj/item/natural/fibers,
 		/obj/item/natural/cloth,
 		/obj/item/grown/log/tree/small,
 		/obj/item/ingot,
-		/obj/item/ammo_casing,
-		/obj/item/ammo_box
+		/obj/item/ammo_casing
 	)
-	var/randomize = rand(1, 100)
+	var/randomize = rand(10, 30)
 	export_type = pick(export_pool)
 	if(export_type == /obj/item/ingot)
 		randomize /= 2
-	if(export_type == /obj/item/reagent_containers/food/snacks/rogue/meat/steak)
-		randomize /= 4
 	required_amount = round(randomize)
 
 /datum/astrarium_quest/export/proc/is_export_item(obj/item/I)
@@ -899,8 +877,6 @@
 		return "REFINED INGOTS"
 	if(export_type == /obj/item/ammo_casing)
 		return "AMMUNITION CASINGS"
-	if(export_type == /obj/item/ammo_box)
-		return "AMMUNITION BOXES"
 	return "UNKNOWN MATERIAL"
 
 /obj/structure/machine/astrarium/proc/send_export(mob/user, datum/astrarium_quest/export/E)
@@ -952,6 +928,9 @@
 	active_quests -= E
 	qdel(E)
 	qdel(C)
+	var/turf/reward_turf = get_turf(user)
+	if(reward_turf)
+		new /obj/item/roguecoin/silver/pilefifty(reward_turf)
 	say("EXPORT CARGO ACCEPTED. MATERIAL TRANSFER COMPLETE.")
 	playsound(src, 'sound/ding.ogg', 100)
 	to_chat(user, span_notice("ASTRARIUM: EXPORT ACCEPTED."))
