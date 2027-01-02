@@ -344,6 +344,13 @@
 /mob/living/simple_animal/hostile/rogue/skeleton/axe,
 /turf/open/floor/rogue/dirt,
 /area/rogue/outdoors/beach/forest/south)
+"apv" = (
+/obj/structure/mineral_door/wood/wardoor{
+	lockid = "risvontag";
+	name = "ENGINSEER"
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "apX" = (
 /obj/structure/spider/stickyweb/solo,
 /turf/open/floor/rogue/grime,
@@ -716,6 +723,13 @@
 "aBH" = (
 /turf/closed/mineral/rogue/bedrock,
 /area/rogue/outdoors/risvon)
+"aCc" = (
+/obj/structure/mineral_door/wood/wardoor{
+	name = "ENGINSEER";
+	lockid = "perserdun"
+	},
+/turf/open/floor/rogue/metal/barograte/open,
+/area/rogue/indoors/perserdunbase)
 "aCg" = (
 /obj/effect/decal/cleanable/blood/gibs/torso,
 /turf/open/floor/rogue/church,
@@ -1666,10 +1680,6 @@
 /obj/structure/roguemachine/goldface/public/organmachine{
 	pixel_y = 4
 	},
-/obj/item/storage/belt/rogue/pouch/coins/mid{
-	pixel_y = -3;
-	pixel_x = -14
-	},
 /obj/structure/fluff/walldeco/med5{
 	pixel_y = 31
 	},
@@ -2297,6 +2307,9 @@
 /obj/structure/flora/roguegrass,
 /turf/open/floor/rogue/grassyel,
 /area/rogue/outdoors/beach/forest/south)
+"bSX" = (
+/turf/closed/wall/mineral/rogue/scary/end/east,
+/area/rogue/indoors/risvonbase)
 "bTl" = (
 /obj/structure/fluff/railing/corner,
 /turf/open/floor/rogue/cobble,
@@ -2499,6 +2512,12 @@
 	},
 /turf/open/floor/rogue/risvon,
 /area/rogue/indoors/risvonbase)
+"cfv" = (
+/obj/structure/table/wood/longreif{
+	dir = 4
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "cfA" = (
 /mob/living/simple_animal/hostile/retaliate/rogue/spider,
 /turf/open/floor/rogue/dirt,
@@ -2553,6 +2572,13 @@
 	},
 /turf/open/floor/rogue/twig,
 /area/rogue/outdoors)
+"ciK" = (
+/obj/item/storage/belt/rogue/surgery_bag/full{
+	pixel_y = 4
+	},
+/obj/structure/table/wood/perserdunsmall/smallmetal3,
+/turf/open/floor/rogue/med,
+/area/rogue/indoors/perserdunbase)
 "ciM" = (
 /obj/structure/barbedwire,
 /turf/open/floor/rogue/grassred,
@@ -4746,6 +4772,9 @@
 	},
 /turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue/outdoors/town)
+"enw" = (
+/turf/closed/wall/mineral/rogue/scary/end/west,
+/area/rogue/indoors/risvonbase)
 "eoR" = (
 /obj/structure/composter/halffull,
 /turf/open/floor/rogue/dirt,
@@ -7716,6 +7745,9 @@
 /obj/effect/decal/cleanable/dirt/grime/grime2,
 /turf/open/floor/rogue/warmetal,
 /area/rogue/under/cave/warmachine)
+"hby" = (
+/turf/closed/wall/mineral/rogue/scary/end/west,
+/area/rogue/indoors/perserdunbase)
 "hbQ" = (
 /obj/effect/decal/remains/corpse/charred,
 /turf/open/floor/rogue/warmetal,
@@ -8011,6 +8043,10 @@
 	},
 /turf/open/floor/rogue/naturalstone,
 /area/rogue/under/cave/warmachine)
+"hpF" = (
+/obj/structure/table/wood/perserdunsmall/smallmetal3,
+/turf/open/floor/rogue/med,
+/area/rogue/indoors/perserdunbase)
 "hpI" = (
 /turf/open/floor/rogue/blocks{
 	dir = 1
@@ -8846,6 +8882,13 @@
 "ifg" = (
 /turf/closed/wall/mineral/rogue/perserdun,
 /area/rogue/outdoors/perserdun)
+"ifj" = (
+/obj/structure/machine/astrarium{
+	pixel_y = 15
+	},
+/obj/effect/decal/cleanable/blood/old,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "ifA" = (
 /obj/structure/fluff/railing/border/west{
 	pixel_x = -5
@@ -9705,6 +9748,12 @@
 /obj/effect/decal/remains/corpse/body/body3,
 /turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue/under/cave/warmachine)
+"iRg" = (
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 4
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "iSC" = (
 /obj/effect/decal/cleanable/dirt/cobweb/cobweb2,
 /turf/open/floor/rogue/ruinedwood/spiral,
@@ -9713,6 +9762,11 @@
 /mob/living/simple_animal/hostile/retaliate/rogue/wolf,
 /turf/open/floor/rogue/naturalstone,
 /area/rogue/outdoors)
+"iSJ" = (
+/obj/structure/table/optable,
+/obj/effect/decal/cleanable/blood/old,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "iSK" = (
 /turf/open/floor/rogue/grasscold,
 /area/rogue/under/cave)
@@ -9899,6 +9953,10 @@
 	},
 /turf/open/floor/carpet/royalblack,
 /area/rogue/indoors/perserdunbase)
+"jcT" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "jdv" = (
 /obj/structure/bars/cemetery,
 /turf/open/floor/rogue/cobble,
@@ -10017,6 +10075,10 @@
 /obj/effect/spawner/lootdrop/valuable_clutter_spawner,
 /turf/open/floor/rogue/twig/platform,
 /area/rogue/outdoors)
+"jln" = (
+/obj/effect/decal/cleanable/blood/old,
+/turf/closed/mineral/rogue/bedrock,
+/area/rogue/outdoors/caves)
 "jlF" = (
 /obj/structure/chair/bench/comfycouch/r,
 /turf/open/floor/rogue/grime,
@@ -10084,6 +10146,14 @@
 	},
 /turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue/outdoors)
+"jpc" = (
+/obj/structure/bed/rogue/inn{
+	dir = 8
+	},
+/obj/effect/landmark/start/magister,
+/obj/effect/landmark/start/magisterlate,
+/turf/open/floor/rogue/perdun,
+/area/rogue/indoors/perserdunbase)
 "jpG" = (
 /obj/structure/fluff/railing/fence,
 /turf/open/floor/rogue/dirt,
@@ -10171,6 +10241,10 @@
 /obj/structure/fluff/railing/border/north,
 /turf/open/water/cleanshallow,
 /area/rogue/indoors/perserdunbase)
+"jug" = (
+/obj/effect/landmark/astrarium_quest,
+/turf/open/floor/rogue/dirt/road,
+/area/rogue/outdoors/beach/forest/south)
 "jus" = (
 /obj/structure/bars/passage/shutter{
 	redstone_id = "perserdungate"
@@ -11766,6 +11840,10 @@
 	},
 /turf/open/floor/rogue/snowrough,
 /area/rogue/outdoors/beach/forest/south)
+"kLR" = (
+/obj/effect/landmark/astrarium_quest,
+/turf/open/floor/rogue/cobble,
+/area/rogue/outdoors/beach/forest/south)
 "kMd" = (
 /obj/structure/bed/rogue/shit,
 /obj/effect/spawner/lootdrop/roguetown/dungeon/armor,
@@ -11919,6 +11997,10 @@
 /area/rogue/indoors/perserdunbase)
 "kUt" = (
 /obj/structure/table/vtable/v2,
+/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
+/obj/item/reagent_containers/glass/bottle/alchemical/meth,
+/obj/item/reagent_containers/glass/bottle/alchemical/meth,
+/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
 "kUx" = (
@@ -12310,10 +12392,12 @@
 /turf/open/floor/rogue/dirt,
 /area/rogue/outdoors)
 "lnp" = (
-/turf/closed/wall/mineral/rogue/risvon/outercorner/dir4{
-	dir = 1
+/obj/structure/mineral_door/wood/wardoor{
+	name = "ENGINSEER";
+	lockid = "perserdun"
 	},
-/area/rogue/indoors/risvonbase)
+/turf/open/floor/rogue/perdun,
+/area/rogue/indoors/perserdunbase)
 "lnt" = (
 /obj/structure/fluff/walldeco/leibware{
 	pixel_y = 32
@@ -12357,6 +12441,12 @@
 /obj/structure/bed/rogue/bedroll,
 /turf/open/floor/rogue/risvon,
 /area/rogue/indoors/risvonbase)
+"lpS" = (
+/obj/structure/closet/crate/roguecloset/dark{
+	pixel_x = 7
+	},
+/turf/open/floor/rogue/perdun,
+/area/rogue/indoors/perserdunbase)
 "lpX" = (
 /obj/structure/bed/rogue/shit,
 /turf/open/floor/rogue/dirt,
@@ -14997,6 +15087,10 @@
 "nSk" = (
 /turf/closed/wall/mineral/rogue/wooddark,
 /area/rogue/outdoors/beach/forest/south)
+"nSt" = (
+/obj/structure/table/wood/longreif,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "nSJ" = (
 /obj/structure/chair/hotspring_bench/right,
 /turf/open/floor/rogue/ruinedwood/spiral,
@@ -15077,6 +15171,10 @@
 /obj/structure/bookcase,
 /turf/open/floor/rogue/carpet,
 /area/rogue/indoors/shelter/town)
+"nXI" = (
+/obj/structure/closet/crate/roguecloset/metal,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "nXK" = (
 /obj/structure/flora/ausbushes/ppflowers,
 /turf/open/floor/rogue/grassred,
@@ -15916,6 +16014,11 @@
 /obj/structure/fluff/railing/border,
 /turf/open/floor/rogue/ruinedwood,
 /area/rogue/indoors/shelter/town/sargoth)
+"oFc" = (
+/obj/structure/table/wood/longreif/alt,
+/obj/item/storage/belt/rogue/surgery_bag/full,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "oFh" = (
 /obj/effect/decal/cobbleedge{
 	pixel_y = -25
@@ -16057,9 +16160,7 @@
 /area/rogue/outdoors/town)
 "oKJ" = (
 /obj/structure/table/vtable,
-/obj/structure/machine/astrarium{
-	pixel_y = 8
-	},
+/obj/item/storage/belt/rogue/pouch/coins/mid,
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
 "oKP" = (
@@ -16074,28 +16175,9 @@
 /turf/open/floor/rogue/cobble,
 /area/rogue/outdoors/exposed/risvonbase)
 "oKZ" = (
-/obj/structure/closet/crate/roguecloset/metal/prac{
-	pixel_x = 2
-	},
-/obj/structure/curtain/black{
-	pixel_y = 1
-	},
-/obj/structure/fluff/railing/border/north{
-	dir = 4;
-	pixel_y = 1;
-	pixel_x = -2
-	},
-/obj/structure/fluff/railing/border/north{
-	dir = 8;
-	pixel_y = 1;
-	pixel_x = 2
-	},
-/obj/structure/fluff/walldeco/serpflag{
-	pixel_x = 16;
-	pixel_y = 32
-	},
-/turf/open/floor/rogue/metal/barograte,
-/area/rogue/indoors/risvonbase)
+/obj/effect/landmark/astrarium_quest,
+/turf/open/floor/rogue/grassyel,
+/area/rogue/outdoors/beach/forest/south)
 "oLc" = (
 /turf/closed/wall/mineral/rogue/tent{
 	dir = 4
@@ -16250,6 +16332,13 @@
 /mob/living/carbon/human/species/human/northern/mad_touched_treasure_hunter,
 /turf/open/floor/rogue/twig,
 /area/rogue/outdoors/beach/forest/south)
+"oRw" = (
+/obj/effect/decal/cleanable/blood{
+	pixel_x = 7;
+	pixel_y = -12
+	},
+/turf/open/floor/rogue/grassred,
+/area/rogue/outdoors/exposed/risvonbase)
 "oSh" = (
 /obj/structure/fluff/railing/border,
 /turf/open/floor/rogue/ruinedwood/spiral,
@@ -17366,6 +17455,13 @@
 	},
 /turf/open/floor/rogue/ruinedwood/turned,
 /area/rogue/outdoors/risvon)
+"pVj" = (
+/obj/effect/decal/edge{
+	color = "#2b2c27";
+	dir = 4
+	},
+/turf/open/floor/rogue/med,
+/area/rogue/indoors/perserdunbase)
 "pVI" = (
 /obj/structure/closet/crate/drawer/random{
 	pixel_y = 0
@@ -17460,6 +17556,9 @@
 	pixel_y = 6
 	},
 /obj/structure/table/wood/perserdunsmall/smallmetal3,
+/obj/structure/fluff/walldeco/weird{
+	pixel_x = -32
+	},
 /turf/open/floor/rogue/perdun,
 /area/rogue/indoors/perserdunbase)
 "pZK" = (
@@ -18731,6 +18830,14 @@
 /obj/structure/table/wood/perserdunsmall,
 /turf/open/floor/rogue/perdun,
 /area/rogue/indoors/perserdunbase)
+"rgM" = (
+/obj/effect/decal/cleanable/blood/puddle{
+	icon_state = "gib4-old";
+	pixel_x = -12;
+	pixel_y = 3
+	},
+/turf/closed/mineral/rogue/bedrock,
+/area/rogue)
 "rhf" = (
 /obj/structure/roguemachine/mail/r{
 	pixel_y = 6;
@@ -19845,12 +19952,9 @@
 	},
 /area/rogue/indoors/shelter/town)
 "sjh" = (
-/obj/structure/bed/rogue/inn{
-	dir = 8
+/obj/structure/fluff/walldeco/weird{
+	pixel_x = -32
 	},
-/obj/effect/landmark/start/chirurgeon,
-/obj/machinery/light/rogue/wallfire/candle/blue/l,
-/obj/effect/landmark/start/chirurgeonlate,
 /turf/open/floor/rogue/perdun,
 /area/rogue/indoors/perserdunbase)
 "sjp" = (
@@ -20201,6 +20305,9 @@
 /obj/machinery/light/rogue/wallfire/candle/weak/r,
 /turf/open/floor/rogue/ruinedwood/spiral,
 /area/rogue/indoors/shelter/town)
+"sAt" = (
+/turf/closed/wall/mineral/rogue/scary/end/east,
+/area/rogue/indoors/perserdunbase)
 "sAD" = (
 /obj/effect/decal/cleanable/blood{
 	icon_state = "floor4-old"
@@ -20983,9 +21090,6 @@
 /obj/item/natural/worms/leech,
 /obj/item/natural/worms/leech,
 /obj/item/natural/worms/leech,
-/obj/item/reagent_containers/glass/bottle/alchemical/meth,
-/obj/item/reagent_containers/glass/bottle/alchemical/meth,
-/obj/item/reagent_containers/glass/bottle/alchemical/heroin,
 /turf/open/floor/rogue/med,
 /area/rogue/indoors/risvonbase)
 "tgX" = (
@@ -21766,11 +21870,9 @@
 /turf/open/floor/rogue/brown,
 /area/rogue/indoors/shelter/town)
 "tUE" = (
-/obj/structure/fluff/walldeco/med2{
-	pixel_x = -32
-	},
-/turf/open/floor/rogue/risvon,
-/area/rogue/indoors/risvonbase)
+/obj/effect/decal/cleanable/blood/old,
+/turf/closed/mineral/rogue/bedrock,
+/area/rogue)
 "tUI" = (
 /obj/machinery/light/roguestreet/midlamp,
 /turf/open/floor/rogue/dirt/road,
@@ -21887,6 +21989,12 @@
 	},
 /turf/open/floor/rogue/perdun,
 /area/rogue/indoors/perserdunbase)
+"tZM" = (
+/obj/effect/decal/cleanable/blood/tracks{
+	dir = 4
+	},
+/turf/closed/mineral/rogue/bedrock,
+/area/rogue/outdoors/caves)
 "uak" = (
 /obj/structure/fluff/walldeco/happy{
 	pixel_x = 32
@@ -22240,6 +22348,15 @@
 /obj/item/roguegem/random,
 /turf/open/floor/carpet/red,
 /area/rogue/indoors/shelter/town/sargoth)
+"umm" = (
+/obj/structure/table/wood/longreif{
+	dir = 1
+	},
+/obj/structure/fluff/walldeco/happy{
+	pixel_y = 31
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "umB" = (
 /turf/closed/wall/mineral/rogue/perserdun/end/east,
 /area/rogue/outdoors/beach/forest/south)
@@ -23953,6 +24070,13 @@
 	},
 /turf/open/floor/rogue/blocks/flipped,
 /area/rogue/indoors/shelter/town)
+"vPb" = (
+/obj/item/bedsheet/rogue/wool,
+/obj/structure/bed/rogue/inn/wool,
+/obj/effect/landmark/start/dottore,
+/obj/effect/landmark/start/dottorelate,
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "vPs" = (
 /obj/structure/table/wood/poor,
 /obj/item/cooking/pan/aalloy,
@@ -24057,6 +24181,14 @@
 /mob/living/carbon/human/species/skeleton/npc/no_equipment,
 /turf/open/floor/rogue/cobble,
 /area/rogue/outdoors)
+"vTk" = (
+/obj/effect/decal/cleanable/blood/puddle{
+	icon_state = "gib4-old";
+	pixel_x = -12;
+	pixel_y = 3
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "vTo" = (
 /obj/structure/bed/rogue,
 /obj/structure/closet/crate/drawer/random{
@@ -24148,6 +24280,13 @@
 /obj/structure/flora/roguegrass,
 /turf/open/floor/rogue/grasscold,
 /area/rogue/outdoors/beach/forest/south)
+"vYl" = (
+/obj/structure/machine/astrarium{
+	pixel_y = 8;
+	pixel_x = 1
+	},
+/turf/open/floor/rogue/perdun,
+/area/rogue/indoors/perserdunbase)
 "vYp" = (
 /obj/item/clothing/cloak/templar/malumite{
 	name = "battered trench tabard";
@@ -25018,6 +25157,12 @@
 /obj/structure/fluff/railing/wood/east,
 /turf/open/floor/rogue/twig/platform,
 /area/rogue/outdoors/perserdun)
+"wQg" = (
+/obj/structure/fluff/walldeco/weird{
+	pixel_y = 32
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
 "wQL" = (
 /obj/effect/decal/cobbleedge{
 	pixel_y = 25;
@@ -25671,6 +25816,10 @@
 /obj/item/restraints/legcuffs/beartrap/armed/camouflage,
 /turf/open/water/swamp/deep,
 /area/rogue/outdoors/perserdun)
+"xwT" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/closed/mineral/rogue/bedrock,
+/area/rogue/outdoors/caves)
 "xxd" = (
 /turf/open/floor/rogue/dirt/road,
 /area/rogue/under/cave)
@@ -26034,10 +26183,6 @@
 /area/rogue/outdoors/rtfield/eora)
 "xOd" = (
 /obj/structure/table/vtable,
-/obj/structure/machine/astrarium{
-	pixel_y = 8;
-	pixel_x = 1
-	},
 /turf/open/floor/rogue/church,
 /area/rogue/indoors/perserdunbase)
 "xOi" = (
@@ -26345,6 +26490,14 @@
 /obj/structure/fluff/walldeco/ubk{
 	pixel_x = -32;
 	pixel_y = -2
+	},
+/turf/open/floor/rogue/risvon,
+/area/rogue/indoors/risvonbase)
+"ybd" = (
+/obj/structure/closet/crate/drawer/random{
+	pixel_y = 11;
+	layer = 2.8;
+	density = 0
 	},
 /turf/open/floor/rogue/risvon,
 /area/rogue/indoors/risvonbase)
@@ -160815,11 +160968,11 @@ hTv
 heT
 kyT
 vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+ulU
+tPP
+tPP
+tPP
+hTv
 vbM
 vbM
 vbM
@@ -161117,14 +161270,14 @@ hWA
 siP
 kyT
 vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+kyT
+ciK
+yee
+hpF
+sIJ
+tPP
+tPP
+hTv
 vbM
 vbM
 vbM
@@ -161418,15 +161571,15 @@ eiI
 kjN
 lOs
 kyT
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+ulU
+hWA
+pVj
+pVj
+pVj
+wot
+oAG
+jpc
+kyT
 vbM
 vbM
 vbM
@@ -161720,15 +161873,15 @@ tPP
 tPP
 tPP
 hWA
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+hby
+vYl
+oAG
+oAG
+oAG
+lnp
+oAG
+lpS
+kyT
 vbM
 vbM
 vbM
@@ -162022,15 +162175,15 @@ tPP
 hTv
 vbM
 vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+sAt
+oAG
+oAG
+oAG
+gen
+ulU
+tPP
+tPP
+hWA
 vbM
 vbM
 vbM
@@ -162324,12 +162477,12 @@ kjN
 kyT
 vbM
 vbM
-vbM
-vbM
-vbM
-vbM
-vbM
-vbM
+rHD
+hTv
+oAG
+oAG
+vLy
+kyT
 vbM
 vbM
 vbM
@@ -162627,11 +162780,11 @@ kyT
 vbM
 vbM
 vbM
-ulU
-tPP
-tPP
-tPP
-hTv
+sIJ
+wJr
+aCc
+hnT
+hUj
 vbM
 vbM
 vbM
@@ -162931,7 +163084,7 @@ ulU
 tPP
 hWA
 sjh
-rgw
+oAG
 pZJ
 kyT
 vbM
@@ -163231,7 +163384,7 @@ kyT
 vbM
 kyT
 bCI
-oAG
+jXo
 oAG
 oAG
 oAG
@@ -183620,7 +183773,7 @@ vbM
 vbM
 vbM
 vbM
-vbM
+tUE
 qSc
 qSc
 qSc
@@ -183630,7 +183783,7 @@ bHz
 bHz
 bHz
 bHz
-bHz
+oRw
 bHz
 bHz
 bHz
@@ -183922,7 +184075,7 @@ vbM
 vbM
 vbM
 vbM
-vbM
+rgM
 qSc
 qSc
 qSc
@@ -184226,7 +184379,7 @@ vbM
 vbM
 vbM
 qSc
-qSc
+xwT
 qSc
 hmT
 fRF
@@ -184527,7 +184680,7 @@ vbM
 vbM
 vbM
 vbM
-qSc
+tZM
 qSc
 qSc
 rRR
@@ -184829,7 +184982,7 @@ vbM
 vbM
 vbM
 vbM
-qSc
+jln
 qSc
 qSc
 uVK
@@ -224528,7 +224681,7 @@ dsK
 kfv
 kfv
 dsK
-vMH
+oKZ
 vMH
 vMH
 vMH
@@ -225781,7 +225934,7 @@ vMH
 vMH
 vMH
 vMH
-vMH
+oKZ
 vMH
 dsK
 iDX
@@ -230348,7 +230501,7 @@ dsK
 fEV
 dsK
 vMH
-vMH
+oKZ
 vMH
 dsK
 mtr
@@ -238440,7 +238593,7 @@ vMH
 vMH
 vMH
 vMH
-vMH
+oKZ
 vMH
 vMH
 vMH
@@ -259954,7 +260107,7 @@ dsK
 kfv
 rtV
 mvr
-mvr
+kLR
 mvr
 kfv
 dsK
@@ -265049,7 +265202,7 @@ vMH
 dsK
 oIs
 kfv
-vMH
+oKZ
 vMH
 vMH
 vMH
@@ -272335,7 +272488,7 @@ vMH
 vMH
 eiM
 vMH
-vMH
+oKZ
 vMH
 kfv
 vMH
@@ -272610,7 +272763,7 @@ vMH
 kfv
 kfv
 vMH
-kfv
+jug
 kfv
 vMH
 vMH
@@ -329191,11 +329344,11 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-aBH
+icS
+uLE
+uLE
+uLE
+scx
 aBH
 aBH
 aBH
@@ -329493,11 +329646,11 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-bQI
+sUh
+nSt
+nXI
+nXI
+cwK
 uLE
 uLE
 uLE
@@ -329795,13 +329948,13 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
+sUh
+umm
+ihx
+ihx
 sUh
 pQD
-tUE
+rTn
 svS
 xnG
 bRo
@@ -330097,12 +330250,12 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
 sUh
-rTn
+cfv
+ihx
+ihx
+fbC
+wQg
 ihx
 ihx
 mLf
@@ -330399,12 +330552,12 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-sUh
-oKZ
+enw
+ifj
+ihx
+ihx
+apv
+ihx
 ihx
 ihx
 ihx
@@ -330701,12 +330854,12 @@ aBH
 aBH
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-sUh
-pQD
+bSX
+vTk
+ihx
+ihx
+apv
+ihx
 ihx
 ihx
 ihx
@@ -331000,15 +331153,15 @@ dnP
 dnP
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-sUh
-rTn
+icS
+uLE
+uLE
+xSt
+ihx
+ihx
+jcT
+mHV
+wQg
 ihx
 ihx
 ihx
@@ -331302,16 +331455,16 @@ dnP
 dnP
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
+sUh
+ybd
+ihx
+apv
+ihx
+iRg
+ihx
 sUh
 pQD
-ihx
+rTn
 xkB
 vvB
 rHc
@@ -331604,14 +331757,14 @@ dnP
 dnP
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-lnp
+sUh
+vPb
+nBq
+mHV
+ihx
+iSJ
+oFc
+cwK
 xnZ
 uLE
 uLE
@@ -331906,14 +332059,14 @@ dnP
 dnP
 aBH
 aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
-aBH
+nBm
+uLE
+uLE
+aRp
+uLE
+uLE
+uLE
+xSt
 sUh
 wkB
 wkB

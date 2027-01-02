@@ -3,7 +3,7 @@
 	desc = ""
 	icon = 'icons/roguetown/mob/robots/mech_infantry.dmi'
 	icon_state = "EB-scout"
-	icon_living = "EB-scout_MG"
+	icon_living = "EB-scout"
 	icon_dead = "EB-scout_dead"
 	gender = NEUTER
 	speech_span = SPAN_ROBOT
@@ -41,14 +41,14 @@
 
 	can_have_ai = FALSE
 	AIStatus = AI_OFF
-	ai_controller = /datum/ai_controller/deepone
+	ai_controller = /datum/ai_controller/strangermelee
 	melee_cooldown = STRANGER_ATTACK_SPEED
 
 /mob/living/simple_animal/hostile/rogue/robot/gunner
 	name = "STRANGER"
 	desc = "A lithe, springy thing. It has a gun attached to the side."
 	icon = 'icons/roguetown/mob/robots/mech_infantry.dmi'
-	icon_state = "EB-scout"
+	icon_state = "EB-scout_MG"
 	icon_living = "EB-scout_MG"
 	icon_dead = "EB-scout_dead"
 	projectiletype = /obj/projectile/bullet/a9mm

@@ -551,7 +551,7 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 /obj/effect/landmark/start/chirurgeonlate
 	name = "Chirurgeon"
 	icon_state = "arrow"
-	jobspawn_override = list("Chirurgeon", "Magister Enginseer")
+	jobspawn_override = list("Chirurgeon")
 	delete_after_roundstart = FALSE
 
 /obj/effect/landmark/start/partisan
@@ -573,6 +573,17 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	icon_state = "arrow"
 	jobspawn_override = list("Envoy")
 	delete_after_roundstart = FALSE
+
+/obj/effect/landmark/start/magister
+	name = "Magister"
+	icon_state = "arrow"
+
+/obj/effect/landmark/start/magisterlate
+	name = "Magister"
+	icon_state = "arrow"
+	jobspawn_override = list("Magister Enginseer")
+	delete_after_roundstart = FALSE
+
 
 /obj/effect/landmark/start/commandant
 	name = "Commandant"
@@ -696,6 +707,16 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark)
 	name = "Kaspafisto"
 	icon_state = "arrow"
 	jobspawn_override = list("Kaspafisto")
+	delete_after_roundstart = FALSE
+
+/obj/effect/landmark/start/dottore
+	name = "Dottore"
+	icon_state = "arrow"
+
+/obj/effect/landmark/start/dottorelate
+	name = "Dottore"
+	icon_state = "arrow"
+	jobspawn_override = list("Dottore Enginseer")
 	delete_after_roundstart = FALSE
 
 /obj/effect/landmark/start/hierarch
@@ -1076,6 +1097,14 @@ INITIALIZE_IMMEDIATE(/obj/effect/landmark/start/new_player)
 	GLOB.ruin_landmarks -= src
 	ruin_template = null
 	. = ..()
+
+/obj/effect/landmark/astrarium_quest
+	name = "astrarium quest"
+	icon_state = "arrow"
+
+/obj/effect/landmark/astrarium_quest/Initialize()
+	. = ..()
+	GLOB.astrarium_quest_spawns += loc
 
 /// Marks the bottom left of the testing zone.
 /// In landmarks.dm and not unit_test.dm so it is always active in the mapping tools.

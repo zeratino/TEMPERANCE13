@@ -10,16 +10,12 @@
 	var/list/active_quests = list()
 	var/active = FALSE
 	var/list/kill_quest_pool = list(
-		/datum/astrarium_quest/kill/wolf,
-		/datum/astrarium_quest/kill/robot,
-		/datum/astrarium_quest/kill/orc,
-		/datum/astrarium_quest/kill/goblin
+		/datum/astrarium_quest/kill/beast
 	)
 	var/list/raid_quest_pool = list(
 		/datum/astrarium_quest/raid/wolf,
 		/datum/astrarium_quest/raid/robot,
-		/datum/astrarium_quest/raid/orc,
-		/datum/astrarium_quest/raid/goblin
+		/datum/astrarium_quest/raid/robot
 	)
 
 /obj/structure/machine/astrarium/proc/get_department_name(department_flag)
@@ -523,6 +519,8 @@
 	desc = "A strange instrument capable of detecting disturbances across the timeline."
 	icon = 'icons/obj/clockwork_objects.dmi'
 	icon_state = "dread_ipad"
+	grid_width = 32
+	grid_height = 32
 	var/datum/astrarium_quest/quest
 	var/mob/living/owner
 	var/department_flag

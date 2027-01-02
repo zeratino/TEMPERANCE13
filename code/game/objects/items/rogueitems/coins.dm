@@ -255,6 +255,14 @@
 	. = ..()
 	set_quantity(rand(8,12))
 
+/obj/item/roguecoin/silver/pilefifty/Initialize()
+	. = ..()
+	set_quantity(10)
+
+/obj/item/roguecoin/silver/pilehundred/Initialize()
+	. = ..()
+	set_quantity(20)
+
 #undef CTYPE_GOLD
 #undef CTYPE_SILV
 #undef CTYPE_COPP
